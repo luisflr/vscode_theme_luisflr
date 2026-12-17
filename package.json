@@ -1,0 +1,23 @@
+{
+  "name": "vim-neon-theme",
+  "displayName": "Vim Neon",
+  "description": "Dark, minimal theme inspired by classic Vim: near-black background, bold high-contrast syntax colors.",
+  "version": "0.0.1",
+  "publisher": "luisflr",
+  "license": "MIT",
+  "icon": "images/icon.png",
+  "engines": { "vscode": "^1.80.0" },
+  "categories": ["Themes"],
+  "keywords": ["theme", "vim", "dark", "neon", "high contrast", "minimal"],
+  "galleryBanner": { "color": "#0b0b0b", "theme": "dark" },
+  "repository": { "type": "git", "url": "https://github.com/TU_USUARIO/vim-neon-theme" },
+  "contributes": {
+    "themes": [
+      {
+        "label": "Vim Neon",
+        "uiTheme": "vs-dark",
+        "path": "./themes/vim-neon-color-theme.json"
+      }
+    ]
+  }
+}
