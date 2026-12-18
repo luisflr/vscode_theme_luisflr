@@ -2,10 +2,10 @@
   "name": "luisgfr-dark",
   "displayName": "LuisGFR Dark",
   "description": "A clean dark theme with cyan, sky and indigo accents.",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "publisher": "luisgfr",
   "license": "MIT",
-  "icon": "icon.png",
+  "icon": "images/icon.png",
   "engines": { "vscode": "^1.80.0" },
   "categories": ["Themes"],
   "keywords": ["theme", "dark", "minimal", "cyan", "flutter", "typescript"],
@@ -14,6 +14,7 @@
     "url": "https://github.com/luisflr/vscode_theme_luisflr.git"
   },
   "galleryBanner": { "color": "#181818", "theme": "dark" },
+  "extensionPack": ["miguelsolorio.symbols"],
   "contributes": {
     "themes": [
       {

@@ -24,7 +24,7 @@
 
     "editor.background": "#1B2434",
     "editor.foreground": "#bae6fd",
-    "editorCursor.foreground": "#22d3ee",
+    "editorCursor.foreground": "#44A89E",
     "editor.lineHighlightBackground": "#2b2b2b59",
     "editor.lineHighlightBorder": "#00000000",
     "editor.selectionBackground": "#5ac0ec38",
@@ -170,7 +170,7 @@
     "terminal.background": "#1B2434",
     "terminal.foreground": "#bae6fd",
     "terminal.selectionBackground": "#5ac0ec38",
-    "terminalCursor.foreground": "#22d3ee",
+    "terminalCursor.foreground": "#44A89E",
     "terminal.ansiBlack": "#2b2b2b",
     "terminal.ansiRed": "#f87171",
     "terminal.ansiGreen": "#53e0ac",
@@ -245,7 +245,7 @@
     {
       "name": "Parameters",
       "scope": ["variable.parameter"],
-      "settings": { "foreground": "#bae6fd", "fontStyle": "italic" }
+      "settings": { "foreground": "#bae6fd", "fontStyle": "" }
     },
     {
       "name": "Properties",
@@ -255,7 +255,7 @@
     {
       "name": "Comment",
       "scope": ["comment", "punctuation.definition.comment"],
-      "settings": { "foreground": "#64748b", "fontStyle": "italic" }
+      "settings": { "foreground": "#64748b", "fontStyle": "" }
     },
     {
       "name": "Structure: keywords, storage, operators, imports",
@@ -265,7 +265,7 @@
     {
       "name": "this / self",
       "scope": ["variable.language"],
-      "settings": { "foreground": "#5ac0ec", "fontStyle": "italic" }
+      "settings": { "foreground": "#5ac0ec", "fontStyle": "" }
     },
     {
       "name": "Structure: brackets (), [], {}",
@@ -275,7 +275,7 @@
     {
       "name": "String",
       "scope": ["string", "string.quoted", "string.template", "punctuation.definition.string", "string punctuation.definition.string"],
-      "settings": { "foreground": "#a5b4fc" }
+      "settings": { "foreground": "#51ed73" }
     },
     {
       "name": "Number, boolean, null, constants, regex, escapes",
@@ -315,7 +315,7 @@
     {
       "name": "Attribute",
       "scope": ["entity.other.attribute-name"],
-      "settings": { "foreground": "#67e8f9", "fontStyle": "italic" }
+      "settings": { "foreground": "#67e8f9", "fontStyle": "" }
     },
     {
       "name": "JSON/YAML key",
@@ -328,7 +328,7 @@
       "settings": { "foreground": "#5ac0ec", "fontStyle": "bold" }
     },
     { "scope": "markup.bold", "settings": { "fontStyle": "bold" } },
-    { "scope": "markup.italic", "settings": { "fontStyle": "italic" } },
+    { "scope": "markup.italic", "settings": { "fontStyle": "" } },
     {
       "scope": ["markup.inline.raw", "markup.fenced_code"],
       "settings": { "foreground": "#a5b4fc" }
@@ -367,7 +367,7 @@
     "function": "#67e8f9",
     "method": "#67e8f9",
     "macro": "#67e8f9",
-    "parameter": { "foreground": "#bae6fd", "italic": true },
+    "parameter": { "foreground": "#bae6fd", "italic": false },
     "variable": "#bae6fd",
     "variable.readonly": "#bae6fd",
     "property": "#67e8f9",
@@ -376,8 +376,8 @@
     "variable.defaultLibrary": "#53e0ac",
     "decorator": "#5ac0ec",
     "keyword": "#5ac0ec",
-    "string": "#a5b4fc",
+    "string": "#51ed73",
     "number": "#c4b5fd",
-    "comment": { "foreground": "#64748b", "italic": true }
+    "comment": { "foreground": "#64748b", "italic": false }
   }
 }
