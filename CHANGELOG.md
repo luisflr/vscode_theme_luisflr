@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.2.0
+- Al seleccionar el tema **LuisGFR Dark** se activa automáticamente el tema de iconos **Symbols** (solo la primera vez, con opción de deshacer).
+
 ## 1.1.0
 - Se instala junto con el tema de iconos **Symbols** (Miguel Solorio) mediante `extensionPack`.
 - Eliminadas todas las cursivas: comentarios, parámetros y demás ahora usan estilo normal.
