@@ -2,13 +2,14 @@
   "name": "luisgfr-dark",
   "displayName": "LuisGFR Dark",
   "description": "A clean dark theme with cyan, sky and indigo accents.",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "publisher": "luisgfr",
   "license": "MIT",
   "icon": "images/icon.png",
   "engines": { "vscode": "^1.80.0" },
   "categories": ["Themes"],
   "main": "./extension.js",
+  "extensionKind": ["ui"],
   "activationEvents": ["onStartupFinished"],
   "keywords": ["theme", "dark", "minimal", "cyan", "flutter", "typescript"],
   "repository": {
@@ -18,6 +19,19 @@
   "galleryBanner": { "color": "#181818", "theme": "dark" },
   "extensionPack": ["miguelsolorio.symbols"],
   "contributes": {
+    "commands": [
+      {
+        "command": "luisgfr.installFont",
+        "title": "Instalar Departure Mono",
+        "category": "LuisGFR"
+      }
+    ],
+    "configurationDefaults": {
+      "editor.fontFamily": "'Departure Mono', Consolas, 'Courier New', monospace",
+      "editor.lineHeight": 1.7,
+      "editor.letterSpacing": -0.5,
+      "terminal.integrated.fontFamily": "'Departure Mono', Consolas, 'Courier New', monospace"
+    },
     "themes": [
       {
         "label": "LuisGFR Dark",
